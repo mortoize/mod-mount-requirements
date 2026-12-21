@@ -2,7 +2,7 @@
 
 # mod-mount-requirements
 
-[English](https://github.com/mortoize/mod-mount-requirements/blob/master/.github/README.md) | [EspaÄ‚Â±ol](https://github.com/mortoize/mod-mount-requirements/blob/master/.github/README_ES.md)
+[English](https://github.com/mortoize/mod-mount-requirements/blob/master/.github/README.md) | [Español](https://github.com/mortoize/mod-mount-requirements/blob/master/.github/README_ES.md)
 
 ## Description
 This module provides a system for customizing mount requirements in AzerothCore.
