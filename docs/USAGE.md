@@ -1,8 +1,6 @@
-# ![logo](https://raw.githubusercontent.com/azerothcore/azerothcore.github.io/master/images/logo-github.png) AzerothCore
+# Mount Requirements usage
 
-# mod-mount-requirements
-
-[English](https://github.com/mortoize/mod-mount-requirements/blob/master/.github/README.md) | [Español](https://github.com/mortoize/mod-mount-requirements/blob/master/.github/README_ES.md)
+[Product overview](../README.md) · [Documentation](README.md) · [Original documentation](history/README.before-maintenance.md)
 
 ## Description
 This module provides a system for customizing mount requirements in AzerothCore.
@@ -16,7 +14,7 @@ It allows you to safely:
 
 ## Requirements
 A recent version of AzerothCore is recommended. This module uses hard-coded item and spell IDs
-that it expects to find within the the configured world database's `item_template` and current `trainer_spell` tables.
+that it expects to find within the configured world database's `item_template` and current `trainer_spell` tables.
 
 ## Installation
 1. Download mod-mount-requirements into the `modules` directory of your AzerothCore source.
